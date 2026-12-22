@@ -9,9 +9,8 @@ GIS developer in Bengaluru, India. I work on ArcGIS Utility Network data for ele
 | Project | What it does | Built with |
 |---|---|---|
 | [Utility Network skill for AI agents](https://github.com/sgdev279/esri-utility-network-skill) | Gives AI assistants reference files and helper scripts for ArcGIS Utility Network questions | Python, GitHub Actions |
-| [utility-network-mcp](https://github.com/sgdev279/utility-network-mcp) | Lets an AI assistant trace and inspect a live Utility Network, read-only by default | Python, Model Context Protocol |
+| [utility-network-mcp](https://github.com/sgdev279/utility-network-mcp) | Lets an AI assistant trace and inspect a Utility Network, read-only by default | Python, Model Context Protocol |
 | [Agricultural service explorer](https://github.com/sgdev279/maplab30-streamlit) | Maps farm services in India and finds villages out of reach | Streamlit, GeoPandas, OpenStreetMap |
-| [Built-up area app](https://github.com/Sayanta279/binary_lulc_streamlit_app) | Runs a trained U-Net on built-up rasters and returns a GeoTIFF | TensorFlow, Rasterio |
 
 ## Tools I use
 
