@@ -2,7 +2,7 @@
 
 I build and advise on ArcGIS Utility Network, web GIS and Python automation, and on letting AI work with network data without putting that data at risk.
 
-**[Portfolio](https://sgdev279.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/sayanta-ghosh-2a01381bb/)** · **[PyPI](https://pypi.org/project/utility-network-mcp/)** · Bengaluru, India
+<a href="https://sgdev279.github.io/"><img src="images/b-portfolio.svg" height="34" alt="Portfolio"></a>&nbsp; <a href="https://www.linkedin.com/in/sayanta-ghosh-2a01381bb/"><img src="images/b-linkedin.svg" height="34" alt="LinkedIn"></a>&nbsp; <a href="https://pypi.org/project/utility-network-mcp/"><img src="images/b-pypi.svg" height="34" alt="PyPI package"></a>
 
 ## Selected work
 
@@ -45,8 +45,23 @@ Finds villages out of reach of farm services in any district, using live OpenStr
 - **AI should read freely and write rarely.** A person approves every change to the network.
 - **Publish what went wrong.** Known limits help people trust a tool.
 
-**Tools:** ArcGIS Pro, ArcGIS Enterprise, Experience Builder, QGIS, Python, ArcPy, TypeScript, React, C#, SQL, PostGIS
+## Experience and education
+
+<img src="images/route.svg" width="100%" alt="Career route. 2025 to now: Engineer, GIS / Esri Applications, Esri India, Bengaluru. 2025: GIS Software Development Intern, Esri India, Navi Mumbai. 2024: First prize, AABTonics, Crop choice app based on soil moisture. 2024: GIS Analyst Intern, CyberTech Systems and Software. 2023 to 2025: MSc Geoinformatics, Symbiosis Institute of Geoinformatics, Pune. 2023: Winner, IIT Bombay Mapathon, Third edition, team entry. 2020 to 2023: BA (Hons) Geography, first position, St Xavier's College, Burdwan">
+
+My MSc dissertation, with the National Institute of Hydrology, was a water accounting dashboard for a river basin of about 19,500 km².
+
+## Tools and training
+
+| Area | What I use |
+|---|---|
+| **Esri** | ArcGIS Pro, ArcGIS Enterprise, ArcGIS Online, Utility Network, Experience Builder, Arcade |
+| **Code** | Python, ArcPy, SQL, JavaScript, TypeScript, React, C#, .NET |
+| **Open source and data** | PostgreSQL, PostGIS, QGIS, GeoPandas, Google Earth Engine |
+| **Courses** | Esri: Utility Network Basics, ArcGIS Maps SDK for JavaScript, ArcGIS Pro SDK for .NET. IIRS (ISRO): Remote Sensing, GIS and GNSS |
+
+---
 
 To talk any of this through, message me on [LinkedIn](https://www.linkedin.com/in/sayanta-ghosh-2a01381bb/).
 
-<sub>M.Sc. Geoinformatics, Symbiosis Institute of Geoinformatics. Projects here are personal, open source or academic, and the views are my own.</sub>
+<sub>Based in Bengaluru, India. Projects here are personal, open source or academic, and the views are my own.</sub>
