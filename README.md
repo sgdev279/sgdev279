@@ -1,6 +1,6 @@
 <img src="images/banner.svg" width="100%" alt="Sayanta Ghosh, GIS developer for electric, gas and water utilities">
 
-I build and advise on ArcGIS Utility Network, web GIS, Python automation and GeoAI for electric, gas and water utilities. I'm a problem solver, and consulting is my main interest.
+I'm a problem solver who builds and advises on ArcGIS Utility Network, web GIS, Python automation and GeoAI for electric, gas and water utilities.
 
 <a href="https://sgdev279.github.io/"><img src="images/b-portfolio.svg" height="34" alt="Portfolio"></a>&nbsp; <a href="https://www.linkedin.com/in/sayanta-ghosh-2a01381bb/"><img src="images/b-linkedin.svg" height="34" alt="LinkedIn"></a>&nbsp; <a href="https://pypi.org/project/utility-network-mcp/"><img src="images/b-pypi.svg" height="34" alt="PyPI package"></a>
 
