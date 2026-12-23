@@ -1,6 +1,6 @@
 <img src="images/banner.svg" width="100%" alt="Sayanta Ghosh, GIS developer for electric, gas and water utilities">
 
-I build and advise on ArcGIS Utility Network, web GIS and Python automation, and on letting AI work with network data without putting that data at risk.
+I build and advise on ArcGIS Utility Network, web GIS, Python automation and GeoAI for electric, gas and water utilities.
 
 <a href="https://sgdev279.github.io/"><img src="images/b-portfolio.svg" height="34" alt="Portfolio"></a>&nbsp; <a href="https://www.linkedin.com/in/sayanta-ghosh-2a01381bb/"><img src="images/b-linkedin.svg" height="34" alt="LinkedIn"></a>&nbsp; <a href="https://pypi.org/project/utility-network-mcp/"><img src="images/b-pypi.svg" height="34" alt="PyPI package"></a>
 
@@ -16,9 +16,9 @@ General AI models get Utility Network questions wrong because the answer depends
 
 ### [Utility Network MCP server](https://github.com/sgdev279/utility-network-mcp)
 
-<a href="https://github.com/sgdev279/utility-network-mcp"><img src="images/mcp.svg" width="100%" alt="An AI assistant reads the Utility Network through nine tools. Writing is off until a person confirms."></a>
+<a href="https://github.com/sgdev279/utility-network-mcp"><img src="images/mcp.svg" width="100%" alt="An assistant connects through the MCP server to ArcGIS Utility Network to trace, look up assets and explain dirty areas"></a>
 
-Lets an assistant trace a network, look up assets and explain dirty areas in plain language. The two tools that change data need a server setting and a confirmation on every call. Tested against a local stand-in for ArcGIS so far.
+Connects AI assistants to ArcGIS Utility Network, so people can trace a network, look up assets and understand dirty areas in plain language. Read-only by default, with 11 tools in all. Tested against a local stand-in for ArcGIS so far.
 
 `Python` `Model Context Protocol` `PyPI`
 
@@ -37,12 +37,12 @@ Finds villages out of reach of farm services in any district, using live OpenStr
 | **Utility Network** | Data readiness, trace configuration, dirty areas and subnetworks |
 | **Web GIS** | Choosing between a configured app, an Experience Builder widget and custom code |
 | **Data quality** | Checks that catch errors before they reach the network |
-| **AI for GIS** | What an assistant may read, and what a person must approve |
+| **GeoAI** | Connecting AI agents and language models to ArcGIS data and services |
 
 ## How I think about GIS
 
 - **Fix the data before building the app.** A trace is only as good as the connectivity beneath it.
-- **AI should read freely and write rarely.** A person approves every change to the network.
+- **Automate the repeat work.** A check that runs every week should be a script.
 - **Publish what went wrong.** Known limits help people trust a tool.
 
 ## Experience and education
