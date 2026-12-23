@@ -1,6 +1,6 @@
 <img src="images/banner.svg" width="100%" alt="Sayanta Ghosh, GIS developer for electric, gas and water utilities">
 
-I build and advise on ArcGIS Utility Network, web GIS, Python automation and GeoAI for electric, gas and water utilities.
+I build and advise on ArcGIS Utility Network, web GIS, Python automation and GeoAI for electric, gas and water utilities. I'm a problem solver, and consulting is my main interest.
 
 <a href="https://sgdev279.github.io/"><img src="images/b-portfolio.svg" height="34" alt="Portfolio"></a>&nbsp; <a href="https://www.linkedin.com/in/sayanta-ghosh-2a01381bb/"><img src="images/b-linkedin.svg" height="34" alt="LinkedIn"></a>&nbsp; <a href="https://pypi.org/project/utility-network-mcp/"><img src="images/b-pypi.svg" height="34" alt="PyPI package"></a>
 
@@ -49,7 +49,7 @@ Finds villages out of reach of farm services in any district, using live OpenStr
 
 <img src="images/route.svg" width="100%" alt="Career route. 2025 to now: Engineer, GIS / Esri Applications, Esri India, Bengaluru. 2025: GIS Software Development Intern, Esri India, Navi Mumbai. 2024: First prize, AABTonics, Crop choice app based on soil moisture. 2024: GIS Analyst Intern, CyberTech Systems and Software. 2023 to 2025: MSc Geoinformatics, Symbiosis Institute of Geoinformatics, Pune. 2023: Winner, IIT Bombay Mapathon, Third edition, team entry. 2020 to 2023: BA (Hons) Geography, first position, St Xavier's College, Burdwan">
 
-My MSc dissertation, with the National Institute of Hydrology, was a water accounting dashboard for a river basin of about 19,500 km².
+My MSc dissertation was a water accounting dashboard for a river basin of about 19,500 km².
 
 ## Tools and training
 
